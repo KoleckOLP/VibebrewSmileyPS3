@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 2013
+VisualStudioVersion = 12.0.21005.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "VibebrewSmiley", "VibebrewSmiley\VibebrewSmiley.vcxproj", "{E6720D6B-6867-44FB-B474-4E94196B2A10}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|PS3 = Debug|PS3
+		HUD_SNC|PS3 = HUD_SNC|PS3
+		HUD|PS3 = HUD|PS3
+		Release|PS3 = Release|PS3
+		SNC Debug|PS3 = SNC Debug|PS3
+		SNC Release|PS3 = SNC Release|PS3
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.Debug|PS3.ActiveCfg = Debug|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.Debug|PS3.Build.0 = Debug|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.HUD_SNC|PS3.ActiveCfg = HUD_SNC|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.HUD_SNC|PS3.Build.0 = HUD_SNC|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.HUD|PS3.ActiveCfg = HUD|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.HUD|PS3.Build.0 = HUD|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.Release|PS3.ActiveCfg = Release|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.Release|PS3.Build.0 = Release|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.SNC Debug|PS3.ActiveCfg = SNC Debug|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.SNC Debug|PS3.Build.0 = SNC Debug|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.SNC Release|PS3.ActiveCfg = SNC Release|PS3
+		{E6720D6B-6867-44FB-B474-4E94196B2A10}.SNC Release|PS3.Build.0 = SNC Release|PS3
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
